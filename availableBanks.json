@@ -102,6 +102,13 @@
     "subject": "粉笔",
     "description": "（个人向）",
     "isSelected": false
+  },
+  {
+    "id": "tk015",
+    "imageResource": "tiku015.png",
+    "title": "《绩效管理》",
+    "subject": "绩效管理",
+    "description": "第 1–5、7–9 章 · 121 道客观题",
+    "isSelected": false
   }
-  
 ]
